@@ -35,7 +35,7 @@ Primary Ability
 You swim faster while being 30% slimmer. (Height is normal)
 <br>You take 3x more Fire Damage.
 
-# Time Walk
+## Time Walk
 Primary Ability
 <br>Charges Vary with Armor (from 4 to 1)
 <br>Charge Cooldown vary on situation (from ~+6% to ~+1% per second)
