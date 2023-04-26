@@ -4,6 +4,9 @@ You move and swim faster while being 1.25 blocks tall. *Effects Lava swim speed 
 <br>You now take damage from being in Water or consuming Water related items.
 <br>You take 80% less Fire Damage.
 
+# Fire Burnout
+Taking Fire Damage removes Hunger and Poison Status Effects
+
 # Cold Sensitive
 You take 5x more Freezing Damage
 <br>When inside Cold Biomes or take Water Damage you build up a Cold Meter
