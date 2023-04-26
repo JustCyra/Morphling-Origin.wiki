@@ -1,4 +1,4 @@
-# Custom Water Protection
+# Custom Water Protection Enchantment
 
 Water Protection enchantment has been reworked for this origin specifically.
 <br>*If enough people show interest I can make this change on all origins, not just Morphling*
