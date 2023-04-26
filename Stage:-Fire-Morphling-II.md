@@ -11,7 +11,7 @@ You take 5x more Freezing Damage
 
 # Blaze Barrage
 Primary Ability
-<br>Charged: 7
+<br>Charges: 7
 <br>Charge Cooldown: 1.5 seconds
 <br><br>On use fires a small fireball at a cost of some hunger.
 <br>These projectiles are more accurate.
