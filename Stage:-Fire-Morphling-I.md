@@ -13,4 +13,5 @@ You take 5x more Freezing Damage
 Primary Ability
 <br>Cooldown: 6 seconds
 <br><br>On use fire 3 small fireballs after a small delay.
-<br>These projectiles do not have perfect accuracy. (Archer Class removes this)
+<br>These projectiles do not have perfect accuracy.
+<br>*If Origins Classes mod is installed and you are Archer Class, the projectiles have perfect accuracy*
