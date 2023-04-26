@@ -1,34 +1,7 @@
 IF YOU DO NOT WISH TO SPOIL YOURSELF DO NOT READ FURTHER!
-You have been warned...
+<br>*You have been warned...*
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-The following steps MUST be done in order and cannot be skipped!
+<br><br><br><br><br>The following steps MUST be done in order and cannot be skipped!
 
 - Right Click an Enchanting Table using 7 Lapis Lazuli while having 20 Levels
 - Eat a Blaze Rod in The Nether
