@@ -33,6 +33,7 @@ Primary Ability
 
 # End Form
 You swim faster while being 30% slimmer. (Height is normal)
+<br>You have ever so slightly better reach and reduced hunger drain *(v2.0.3+)*
 <br>You take 3x more Fire Damage.
 
 ## Time Walk
