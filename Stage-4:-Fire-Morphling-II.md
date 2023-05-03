@@ -12,7 +12,7 @@ You take 5x more Freezing Damage
 <br>When inside Cold Biomes or take Water Damage you build up a Cold Meter
 <br>While you have this Cold Meter active you move and attack slower
 
-# Blaze Barrage
+# Blazing Barrage
 Primary Ability
 <br>Charges: 7
 <br>Charge Cooldown: 1.5 seconds
