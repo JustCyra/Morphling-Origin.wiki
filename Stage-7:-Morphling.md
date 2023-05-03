@@ -14,7 +14,7 @@ You move and swim faster while being 1.25 blocks tall. *Effects Lava swim speed 
 <br>You have +2 Natural Armor.
 <br>You take 80% less Fire Damage.
 
-## Fire Burnout
+## Burnout
 Taking Fire Damage removes Hunger and Poison Status Effects
 
 ## Cold Sensitive
@@ -22,7 +22,7 @@ You take 5x more Freezing Damage
 <br>When inside Cold Biomes or take Water Damage you build up a Cold Meter
 <br>While you have this Cold Meter active you move and attack slower
 
-## Blaze Barrage
+## Blazing Barrage
 Primary Ability
 <br>Charges: 7
 <br>Charge Cooldown: 1.5 seconds
