@@ -3,7 +3,7 @@ IF YOU DO NOT WISH TO SPOIL YOURSELF DO NOT READ FURTHER!
 
 <br><br><br><br><br>The following steps MUST be done in order and cannot be skipped!
 
-- Right Click an Enchanting Table using 7 Lapis Lazuli while having 20 Levels
+- Right Click an Enchanting Table using 7 Lapis Lazuli while having 15 Levels
 - Eat a Blaze Rod in The Nether
 - Explode yourself using a Respawn Anchor in Overworld
 - Visit The End
