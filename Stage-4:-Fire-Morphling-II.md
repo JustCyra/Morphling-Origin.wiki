@@ -1,7 +1,7 @@
 # Blazed Waterborn
 You move and swim faster while being 1.25 blocks tall. *Effects Lava swim speed too!*
 <br>You only have 7 Hearts but +2 Natural Armor.
-<br>You now take damage from being in Water or consuming Water related items.
+<br>You take damage from being in Water or consuming Water related items.
 <br>You take 80% less Fire Damage.
 
 # Burnout
