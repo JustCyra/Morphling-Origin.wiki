@@ -28,7 +28,7 @@ Primary Ability
 <br>Charge Cooldown: 1.5 seconds
 <br><br>On use fires a small fireball at a cost of some hunger.
 <br>These projectiles are more accurate.
-<br>*If Origins Classes mod is installed and you are Archer Class, the projectiles have perfect accuracy*
+<br>*If Origins Classes mod is installed and you are Archer Class, these projectiles have perfect accuracy*
 <br>When used you are knocked a bit back but can be negated if sneaking.
 
 # End Form
