@@ -1,7 +1,7 @@
 # Unstable Waterborn
-You swim faster while being 30% slimmer. (Height is normal)
+You swim faster while being 30% slimmer and 10% taller.
 <br>You only have 7 Hearts.
-<br>You have ever so slightly better reach and reduced hunger drain *(v2.0.3+)*
+<br>You have ever so slightly better reach and reduced hunger drain*
 <br>You take damage from being in Water or consuming Water related items.
 <br>You take 3x more Fire Damage.
 
