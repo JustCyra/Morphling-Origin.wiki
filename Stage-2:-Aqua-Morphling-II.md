@@ -15,3 +15,4 @@ Primary Ability
 <br>During this you are immune to Wither and Magic damage.
 <br>*You can cancel this ability at any time using your sneak button.*
 <br>*You still take damage that is an area of effect like explosions*
+<br>*Taking damage in any way cancels this ability automatically*
