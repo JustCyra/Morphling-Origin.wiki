@@ -3,9 +3,11 @@ You move and swim faster while being 1.25 blocks tall. *Effects Lava swim speed 
 <br>You only have 7 Hearts but +2 Natural Armor.
 <br>You take damage from being in Water or consuming Water related items.
 <br>You take 80% less Fire Damage.
+<br>If you have total Fire Protection enchantment of 4 or more you become completely Fire Immune
 
 # Burnout
 Taking Fire Damage removes Hunger and Poison Status Effects
+<br>*Having Fire Immunity triggers this automatically*
 
 # Cold Sensitive
 You take 5x more Freezing Damage
